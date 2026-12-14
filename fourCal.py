@@ -27,20 +27,31 @@ class FourCal: # 사칙연산을 해주는 클래스 설계도
 
     # 클래스 내에 선언된 함수->메서드
     def add(self):
-        result = self.firstnum = self.firstnum + self.secondnum
+        result = self.firstnum + self.secondnum
         return result
 
     def sub(self):
-        result = self.firstnum = self.firstnum - self.secondnum
+        result = self.firstnum - self.secondnum
         return result
 
     def mul(self):
-        result = self.firstnum = self.firstnum * self.secondnum
+        result = self.firstnum * self.secondnum
         return result
 
     def div(self):
-        result = self.firstnum = self.firstnum / self.secondnum
+        result = self.firstnum / self.secondnum
         return result
+
+class MoreCalcu(FourCal): # FourCal 클래스의 자식 클래스
+    def pow(self):
+        return self.firstnum ** self.secondnum # 2, 3 -> 2의 3승을 반환
+
+mc1 = MoreCalcu(2,3)
+
+print(mc1.add())
+print(mc1.firstnum)
+print(mc1.secondnum)
+print(mc1.pow())
 
 
 fourCal1 = FourCal(1,2)
