@@ -43,10 +43,18 @@ class FourCal: # 사칙연산을 해주는 클래스 설계도
         return result
 
 class MoreCalcu(FourCal): # FourCal 클래스의 자식 클래스
-    def pow(self):
-        return self.firstnum ** self.secondnum # 2, 3 -> 2의 3승을 반환
+    def __init__(self, firstnum, secondnum, thirdnum, fourthnum):
+        super().__init__(firstnum, secondnum)
+        # 부모 클래스의 생성자 호출(부모 초기화자의 멤버변수를 초기화)
 
-mc1 = MoreCalcu(2,3)
+        # 자식 본인 멤버변수 초기화
+        self.thirdnum = thirdnum;
+        self.fourthnum = fourthnum;
+
+    def pow(self):
+        return self.thirdnum ** self.fourthnum # 2, 3 -> 2의 3승을 반환
+
+mc1 = MoreCalcu(10, 20, 2,3)
 
 print(mc1.add())
 print(mc1.firstnum)
