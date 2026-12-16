@@ -12,14 +12,14 @@ import random
 
 nums = random.sample(range(1, 10), 3)
 # 3개의 숫자(1~9)원소를 가지는 리스트->중복을 허용하지 않음
-print(nums)
+# print(nums) # 정답 출력
 
 count = 0
 
 while True:
     # 게이머가 입력한 3자리 숫자 가져오기
     question = input("3자리 숫자를 입력하세요(단, 0은 사용되지 않습니다):")
-    print(question)
+    # print(question)
     if question == '0':
         print("프로그램을 종료합니다.")
         break
@@ -37,7 +37,7 @@ while True:
     # guess = list(map(int, question))
     # map-> 정수 한자리씩 가져와서 리스트에 추가->리스트가 반환
 
-    print(guess)
+    # print(guess)
 
     count = count + 1 # 시도 횟수
 
@@ -61,7 +61,7 @@ while True:
     # if guess[2] in nums:
     #     ball = ball + 1
 
-    print(ball)
+    # print(ball)
 
     for i in range(3): # i= 0,1,2
         if nums[i] == guess[i]:
