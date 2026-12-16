@@ -1,0 +1,20 @@
+sum = 0
+
+for i in range(1, 1000): # 1~1000미만
+    if i % 3 == 0 or i % 5 == 0:
+        sum += i
+
+
+print(sum)
+
+sum = 0
+for i in range(1, 1000): # 1~1000미만
+    if i % 3 == 0:
+        sum += i
+    if i % 5 == 0:
+        sum += i
+    if i % 15 == 0:
+        sum -= i
+
+print(sum)
+
